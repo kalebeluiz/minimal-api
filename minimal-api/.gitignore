@@ -1,6 +1,25 @@
 ﻿# Created by https://www.toptal.com/developers/gitignore/api/windows,macos,linux,dotnetcore,visualstudio
 # Edit at https://www.toptal.com/developers/gitignore?templates=windows,macos,linux,dotnetcore,visualstudio
 
+# Evita erros de permissão e arquivos locais do Visual Studio
+.vs/
+
+
+# Cache de build temporário
+*.vsidx
+FileContentIndex/
+
+# Resultados de testes e logs locais
+TestResults/
+*.log
+
+# Pasta de uploads temporários (se existir no projeto)
+Uploads/
+Temp/
+
+# Evita incluir arquivos de ambiente local
+appsettings.Development.json
+
 ### DotnetCore ###
 # .NET Core build folders
 bin/
