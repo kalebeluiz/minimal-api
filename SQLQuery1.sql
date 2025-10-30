@@ -1,1 +1,0 @@
-﻿CREATE DATABASE	minimal_apitest	
